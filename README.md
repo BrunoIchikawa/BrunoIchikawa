@@ -7,9 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/bruno-ichikawa-88a5b229"><img src="https://img.shields.io/badge/LinkedIn-bruno--ichikawa-0A66C2?style=flat-square&labelColor=0F172A" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:bruno.ichikawa@outlook.com.br"><img src="https://img.shields.io/badge/E--mail-bruno.ichikawa@outlook.com.br-1E293B?style=flat-square&labelColor=0F172A" alt="E-mail Profissional" /></a>&nbsp;
-  <a href="https://eeprofmsmd.com.br"><img src="https://img.shields.io/badge/Produ%C3%A7%C3%A3o-eeprofmsmd.com.br-0F766E?style=flat-square&labelColor=0F172A" alt="Site em Produção" /></a>
+  <a href="https://www.linkedin.com/in/bruno-santos-ichikawa-88a5b2298/"><img src="https://img.shields.io/badge/LinkedIn-bruno--santos--ichikawa-0A66C2?style=flat-square&labelColor=0F172A" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:bruno.ichikawa@outlook.com.br"><img src="https://img.shields.io/badge/E--mail-bruno.ichikawa@outlook.com.br-1E293B?style=flat-square&labelColor=0F172A" alt="E-mail Profissional" /></a>
 </p>
 
 <br />
