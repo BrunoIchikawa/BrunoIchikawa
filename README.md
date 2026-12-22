@@ -74,29 +74,17 @@ Consertar hardware antigo · cozinhar na panela de pressão
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cphp%2Cmysql%2Csqlite%2Cpython%2Cjava%2Cfirebase&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cphp%2Cmysql%2Csqlite%2Cpython%2Cjava%2Cfirebase&theme=light" />
-  <img src="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cphp%2Cmysql%2Csqlite%2Cpython%2Cjava%2Cfirebase&theme=dark" alt="C#, .NET, PHP, MySQL, SQLite, Python, Java e Firebase" />
-</picture>
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,php,mysql,sqlite,python,java,firebase&perline=8&theme=dark" alt="C#, .NET, PHP, MySQL, SQLite, Python, Java e Firebase" />
+</p>
 
-<br />
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,html,css,flutter,dart&perline=8&theme=dark" alt="React, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Flutter e Dart" />
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Cjs%2Ctailwind%2Chtml%2Ccss%2Cflutter%2Cdart&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Cjs%2Ctailwind%2Chtml%2Ccss%2Cflutter%2Cdart&theme=light" />
-  <img src="https://skillicons.dev/icons?i=react%2Cts%2Cjs%2Ctailwind%2Chtml%2Ccss%2Cflutter%2Cdart&theme=dark" alt="React, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Flutter e Dart" />
-</picture>
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cfigma%2Cvscode%2Cvisualstudio%2Cubuntu%2Cunity&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cfigma%2Cvscode%2Cvisualstudio%2Cubuntu%2Cunity&theme=light" />
-  <img src="https://skillicons.dev/icons?i=git%2Cgithub%2Cfigma%2Cvscode%2Cvisualstudio%2Cubuntu%2Cunity&theme=dark" alt="Git, GitHub, Figma, VS Code, Visual Studio, Ubuntu e Unity" />
-</picture>
-
-<br />
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,figma,vscode,visualstudio,ubuntu,unity&perline=8&theme=dark" alt="Git, GitHub, Figma, VS Code, Visual Studio, Ubuntu e Unity" />
+</p>
 
 <sub>Base principal: C#, ASP.NET Core, Entity Framework, MySQL, Git e Requisitos · Prática em projetos: PHP, React/TS, Flutter/Dart e automação Python assistida por IA · Fundamentos: Java, SQLite, Firebase, Ubuntu Server e Unity</sub>
 
